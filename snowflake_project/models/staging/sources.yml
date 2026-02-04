@@ -1,0 +1,37 @@
+version: 2
+
+sources:
+  - name: adventureworks
+    database: ACUMENBI_ADVENTUREWORKS
+    schema: HUMANRESOURCES
+    tables:
+      - name: DEPARTMENT
+        description: "Department master data from AdventureWorks"
+
+  - name: adventureworks_shift
+    database: ACUMENBI_ADVENTUREWORKS
+    schema: HUMANRESOURCES
+    tables:
+      - name: SHIFT
+        description: "Shift master data from AdventureWorks"      
+
+  - name: adventureworks_empdepthis
+    database: ACUMENBI_ADVENTUREWORKS
+    schema: HUMANRESOURCES
+    tables:
+      - name: EMPLOYEEDEPARTMENTHISTORY
+        description: "Empdepthis master data"      
+   
+  - name: adventureworks_emp
+    database: ACUMENBI_ADVENTUREWORKS
+    schema: HUMANRESOURCES
+    tables:
+      - name: EMPLOYEE
+        description: "Employee master data from AdventureWorks"
+
+  - name: adventureworks_per
+    database: ACUMENBI_ADVENTUREWORKS
+    schema: PERSON
+    tables:
+      - name: PERSON
+        description: "Person master data from AdventureWorks"            
